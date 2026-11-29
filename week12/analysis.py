@@ -1,5 +1,5 @@
 import pandas as pd
-df = pd.read_csv("mini.csv")
+df = pd.read_csv("scores_2026.csv")
 
 
 
@@ -17,8 +17,8 @@ def 정제(df):
     print(f"중복 제거 {len(정제본)}")
 
     # 반과 과목의 앞뒤 공백을 제거한다.
-    정제본["반"] = 정제본["반"].str.strip()
-    정제본["과목"] = 정제본["과목"].str.strip()
+    #정제본["반"] = 정제본["반"].str.strip()
+    #정제본["과목"] = 정제본["과목"].str.strip()
     print(f"공백 제거 {len(정제본)}")
 
     # 점수가 0~100 범위를 벗어난 행을 삭제한다.
